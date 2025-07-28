@@ -84,7 +84,7 @@ if ( function_exists('get_field') ) {
             </div>
             <div class="c-productpage-config">
               
-              <p class="u-bold u-font2">From <?php woocommerce_template_single_price(); ?></p>
+              <p class="u-bold u-font2"><?php /* From */ woocommerce_template_single_price(); ?></p>
               <?php woocommerce_template_single_add_to_cart(); ?>
               <div class="c-productpage-attributes">
                 <php get_template_part( 'woocommerce/single-product/product-attributes' ); >
