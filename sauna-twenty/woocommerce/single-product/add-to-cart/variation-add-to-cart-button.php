@@ -37,6 +37,5 @@ global $product;
 
 	<div>
 		<input type="submit" value="Enquire now" class="c-button c-button--fill">
-		<p class="u-font-1 u-nudge-v u-center">Enjoy free shipping!</p>
 	</div>
 </div>

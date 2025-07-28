@@ -1,0 +1,4 @@
+Sauna.co.nz is a fairly bog standard woo commerce implementation on wordpress with a custom theme I build using ACF pro. That's about it with this one. The theme is called sauna-twenty and the other themes are just there because I have to put my git repo a level up so that wpmigrate pro doesn't overwrite it whenever I pull. But you can ignore code in any other theme, they are also not tracked in git.
+
+## From $price
+i need to delete all instances of the From on prices n listings and on product page buy sections. Can I comment them out so its easy to locate the amends and put them back if needed.
