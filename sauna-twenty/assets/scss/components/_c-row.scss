@@ -1,0 +1,18 @@
+
+.c-row {
+  width: auto;
+  padding: 0 1rem;
+}
+.c-row > section,
+.c-row > main,
+.c-row > div {
+  max-width: var(--page);
+  width: auto;
+  margin: 0 auto;
+}
+
+@media (max-width: 767px) {
+  .c-row.c-row--fill {
+    padding: 0;
+  }
+}

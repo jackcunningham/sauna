@@ -1,0 +1,16 @@
+.c-tag {
+    background-color: var(--color-tint);
+    padding:0 0.5rem;
+    font-weight: var(--bold);
+    font-size: var(--font-1);
+    color: var(--color-default);
+    line-height: 1.6rem;
+    border-radius: 3px;
+    display: inline-block;
+
+
+    a {
+        color: var(--color-default);
+        text-decoration: none;
+    }
+}

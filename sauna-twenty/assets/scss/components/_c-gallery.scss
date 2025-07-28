@@ -1,0 +1,22 @@
+.c-gallery {
+  columns: 2;
+  column-gap: 0.66rem;
+  margin: 0.66rem 0 var(--interval);
+  @media (min-width: 768px) {
+    columns: 3;
+    column-gap: 1rem;
+    margin: 1rem 0 var(--interval);
+  }
+
+  img {
+    display: block;
+    margin: 0 0 0.66rem;
+    border-radius: var(--radius);
+    overflow: hidden;
+    max-width: 100%;
+    @media (min-width: 768px) {
+      margin: 0 0 1rem;
+      border-radius: 0.5rem;
+    }
+  }
+}

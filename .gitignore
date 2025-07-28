@@ -1,0 +1,14 @@
+# Ignore all
+/*
+
+# Ignore common files
+.DS_Store
+*.log
+node_modules/
+*.tmp
+*.temp
+
+# Whitelist specific items
+!.gitignore
+!CLAUDE.md
+!sauna-twenty/

@@ -1,0 +1,104 @@
+.c-checkout {
+    display: grid;
+    margin: var(--interval) 0;
+    grid-template-columns: 1fr;
+    gap: 2rem 6%;
+    @media (min-width: 768px) {
+        grid-template-columns: 1fr 1fr
+    }
+
+    .c-checkout-summary {
+        padding: 0.5rem 1.5rem 1rem;
+        border-radius: var(--radius);
+        box-shadow: inset 0 0 0 1px var(--color-rule), var(--drop);
+
+    }
+
+    
+
+
+
+}
+
+.woocommerce form label {
+    margin: 0.5rem 0 0.25rem;
+    font-size: var(--font-1);
+    line-height: 1.2em !important;
+}
+
+.woocommerce form input,
+.woocommerce form.c-checkout textarea,
+.woocommerce form select {
+    margin: 0.15rem 0;
+    font-size: var(--font1);
+    line-height: var(--tap) !important;
+    padding: 0 0.5rem
+}
+
+.woocommerce form.c-checkout textarea {
+    padding: 0.5rem;
+    min-height: 6em !important;
+    line-height: 1.5em !important;
+}
+
+.woocommerce form select {
+    padding: 1em 0.5rem;
+    line-height: 2rem !important;
+}
+
+.woocommerce form .select2-selection,
+.woocommerce .select2-selection__rendered,
+.woocommerce .select2-selection__placeholder,
+.woocommerce .select2-selection__arrow {
+    height: var(--tap) !important;
+    line-height: var(--tap) !important;
+}
+
+.woocommerce form p.form-row {
+    margin: 0 !important;
+}
+
+
+.woocommerce table.shop_table,
+.woocommerce table.shop_table tr,
+.woocommerce table.shop_table td,
+.woocommerce table.shop_table th {  
+    padding: 0.5rem 0 !important;
+    border: none !important;
+}
+
+.woocommerce-checkout #payment {
+    background: #f2f2f2;
+
+    .button.alt {
+        background-color: var(--color-primary);
+        line-height: var(--tap);
+        padding: 0 2rem
+    }
+}
+
+.woocommerce-checkout #payment {
+	border-radius: var(--radius) !important;
+ 
+	div.payment_box {
+		background-color: #EBDCBE !important;
+		border-radius: var(--radius) !important;
+		&::before {
+    		border-bottom-color: #EBDCBE !important;
+		}
+		fieldset {
+			border: none !important;
+		}
+		iframe {
+			box-shadow: none !important;
+			background: none !important;
+			border-radius: 0 !important;
+		}
+	}
+}
+
+@media (min-width: 768px) { 
+    .woocommerce-NoticeGroup.woocommerce-NoticeGroup-checkout {
+        grid-column: span 2 !important;
+    }
+}

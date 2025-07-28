@@ -1,0 +1,101 @@
+.c-tabs {
+    margin: var(--interval) 0;
+    border-top: 1px solid var(--color-rule);
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-start;
+    @media (min-width: 768px) {
+        display: block;
+        border: none;
+    }
+
+    h2 {
+        font-size: var(--font1);
+        display: block;
+        line-height: var(--tap);
+        margin: 0 1rem 0 0;
+        position: relative;
+
+        &::after {
+            content: '';
+            display: block;
+            position: absolute;
+            top: 0.66rem;
+            right: -1rem;
+            width: 1.5rem;
+            height: 1.5rem;
+            background: url(../img/select.svg) no-repeat;
+            background-size: contain;
+            transition: transform 0.33s var(--bounce);
+            transform: rotate(-90deg);
+        }
+
+        &.c-tab-active {
+            &::after {
+                transform: rotate(0deg);
+            }
+        }
+        
+        &:nth-of-type(1) { order: 10 }
+        &:nth-of-type(2) { order: 20 }
+        &:nth-of-type(3) { order: 30 }
+        &:nth-of-type(4) { order: 40 }
+        &:nth-of-type(5) { order: 50 }
+        &:nth-of-type(6) { order: 60 }
+        &:nth-of-type(7) { order: 70 }
+        &:nth-of-type(8) { order: 80 }
+
+        @media( min-width: 768px ) {
+            display: inline-block;
+            margin: 0 0.5rem 0.5rem 0;
+            &::after {
+                content: '';
+                display: block;
+                position: absolute;
+                top: auto;
+                bottom: 5px;
+                right: auto;
+                width: 100%;
+                height: 2px;
+                background: var(--color-default);
+                transform: scaleX(0);
+                margin: 0 auto;
+            }
+            &.c-tab-active,
+            &.c-tab-initial {
+                &::after {
+                    transform: scaleX(1);
+                }
+            }
+        }
+    }
+
+    & > div {
+        display: block;
+        max-height: 0;
+        overflow: hidden;
+        border-bottom: 1px solid var(--color-rule);
+
+        &.c-tab-active {
+            max-height: none;
+        }
+
+        @media( min-width: 768px ) {
+            border: none;
+            &.c-tab-initial {
+                max-height: none;
+            }
+        }
+
+        &:nth-of-type(1) { order: 15 }
+        &:nth-of-type(2) { order: 25 }
+        &:nth-of-type(3) { order: 35 }
+        &:nth-of-type(4) { order: 45 }
+        &:nth-of-type(5) { order: 55 }
+        &:nth-of-type(6) { order: 65 }
+        &:nth-of-type(7) { order: 75 }
+        &:nth-of-type(8) { order: 85 }
+
+    }
+
+}

@@ -1,0 +1,54 @@
+.c-testimonials {
+    max-width: 100%;
+    overflow: hidden;
+
+
+
+    .swiper-pagination {
+        bottom: auto;
+        top: auto;
+        position: static;
+        margin: 2rem auto 0;
+    }
+
+    .swiper-pagination-bullet-active {
+        background: var(--color-default);
+    }
+
+}
+
+
+
+
+.c-testimonial {
+    display: block;
+    text-align: center;
+    font-weight: normal;
+    font-size: var(--font2);
+    margin: 0;
+
+    .c-testimonial-stars {
+        display: block;
+        margin: 10px auto;
+        width: 100px;
+        height: 20px;
+        background: url('../img/star.svg') repeat-x transparent;
+        background-size: 20px;
+    }
+
+    cite {
+        font-style: normal;
+        font-weight: var(--bold);
+        display: block;
+        margin: 0.5em auto;
+        font-size: var(--font1);
+    }
+}
+
+.testimonials-swiper .c-testimonial {
+    background-color: white;
+    border-radius: 2rem;
+    padding: 1rem;
+    box-shadow: inset 0 0 0 1.5px var(--color-default);
+    font-size: var(--font1);
+}

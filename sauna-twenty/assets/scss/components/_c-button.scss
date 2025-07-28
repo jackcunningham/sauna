@@ -1,0 +1,52 @@
+.c-button,
+a.button,
+input[type=submit].c-button {
+  line-height: var(--tap);
+  display: inline-block;
+  padding: 0 1.5rem;
+  color: white;
+  box-shadow: inset 0 0 0 1.5px var(--color-primary);
+  background-color: var(--color-primary);
+  text-decoration: none !important;
+  text-align: center;
+  font-weight: var(--bold);
+  font-size: var(--font-1);
+  border-radius: 1.5rem !important;
+  border: none !important;
+  appearance: none;
+  user-select: none;
+  cursor: pointer;
+  transition: 0.2s transform var(--bounce);
+
+  &.c-button--keyline {
+    background-color: transparent;
+    box-shadow: inset 0 0 0 1.5px var(--color-default);
+    color: var(--color-default);
+  }
+
+  &.c-button--fill {
+    display: block
+  }
+
+  &.c-button--burger {
+    line-height: 2.33rem;
+    padding: 0 1rem;
+    margin: 0.25rem 0 0 0.5rem;
+    color: white; 
+  }
+}
+
+button.button {
+  border-radius: 1.5rem !important;
+}
+
+.c-button:hover,
+.c-button:active {
+  transform: scale(1.05);
+}
+
+input[type=submit].c-button {
+  display: block;
+  text-align: center;
+  width: 100%;
+}

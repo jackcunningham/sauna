@@ -1,0 +1,86 @@
+
+.c-faqs.c-faqs--columns {
+  @media (min-width: 768px) { 
+    columns: 2;
+    gap: 4%; 
+  }
+}
+
+
+.c-faq-wrapper {
+  break-inside: avoid-column;
+}
+
+.c-faqs dl {
+  display: block;
+  margin: 0;
+  padding: 0;
+}
+
+.c-faqs dt {
+  display: block;
+  font-weight: var(--bold);
+  margin: 0;
+  position: relative;
+  padding: 1rem 2rem 1rem 0;
+  transition: all var(--bounce) 0.33s;
+  line-height: 1.2em;
+  cursor: pointer;
+  &:first-child {
+    margin-top: 0 !important;
+  }
+}
+
+.c-faqs dt::after {
+  position: absolute;
+  display: inline-block;
+  text-align: center;
+  width: 1.15rem;
+  height: 1.15rem;
+  line-height: 1.15rem;
+  padding: 0;
+  top: 1.15rem;
+  right: 0;
+  content: "▼";
+  transform-origin: center;
+  transform: rotate(-90deg);
+  transition: var(--bounce) all 0.33s;
+  font-size: 0.66rem;
+}
+
+.c-faqs .c-faq-wrapper.open dt::after {
+  transform: rotate(0);
+}
+
+
+.c-faqs dd {
+  display: block;
+  border-bottom: 1px var(--color-default) solid;
+  margin: 0;
+  padding: 0;
+  transition: 0.33s max-height ease, 0.66s padding ease;
+  max-height: 0;
+  overflow: hidden;
+  padding: 0;
+}
+
+.c-faq-wrapper.open { 
+
+  dt {
+    font-size: var(--font2);
+    padding: 2rem 2rem 0.5rem 0;
+
+    &::after {
+      top: 2.25rem;
+    }
+  }
+
+  dd {
+    max-height: 800px;
+    padding: 0.33rem 0 1rem;
+
+    p:first-child {
+      margin-top: 0;
+    }
+  }
+}

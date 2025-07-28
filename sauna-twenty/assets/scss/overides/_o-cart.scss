@@ -1,0 +1,67 @@
+.cart-collaterals {
+    margin: 0 0 var(--interval);
+    .cross-sells {
+        display: none;
+    }
+}
+
+
+.woocommerce a:not(.button) {
+    // color: var(--color-default) !important;
+    // text-decoration: none !important;
+
+    &:hover {
+        // text-decoration: underline !important;
+    }
+}
+
+.woocommerce a.remove,
+.woocommerce a.remove:hover {
+    background: #f2f2f2;
+    color: var(--color-default) !important;
+}
+
+.woocommerce .product-thumbnail {
+    aspect-ratio: 1 /1;
+
+    img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+}
+
+
+.woocommerce {
+    .checkout-button {
+        background-color: var(--color-primary) !important;
+    }
+
+    .product-name a {
+        color: var(--color-default) !important;
+        text-decoration: none !important;
+    }
+
+    .product-remove a {
+        font-weight: normal;
+        font-size: 1rem;
+    }
+
+    .product-thumbnail a {
+        display: block;
+        width: 3rem;
+        height: 3rem;
+        overflow: hidden;
+        border-radius: 50%;
+        margin: 0 0.5rem;
+        box-shadow: var(--drop);
+
+        img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+    }
+}
+

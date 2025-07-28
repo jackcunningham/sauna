@@ -1,0 +1,136 @@
+
+
+
+.c-navigation .c-search-form {
+    position: absolute;
+    top: 0;
+    right: 0;
+    z-index: 99;
+    width: calc(80px + 50vw);
+    max-width: calc(540px + 20vw);
+    height: var(--tap);
+
+    
+}
+
+
+.c-search-close {
+    display: none;
+}
+
+.c-navigation .c-search-close {
+    display: block !important;
+    background: var(--color-lite);
+    top: 0.75rem;
+    right: 4rem;
+    position: absolute;
+    width: 1.5rem;
+    height: 1.5rem;
+    line-height: 1.5rem;
+    font-weight: var(--bold);
+    font-size: var(--font1);
+    text-align: center;
+    border-radius: 50%;
+    transform: rotate(45deg);
+    z-index: 100;
+
+}
+
+.c-navigation .c-search {
+    @media (max-width: 767px) {
+        left: 0;
+        position: absolute;
+        top: 8rem;
+        right: auto;
+    }
+}
+
+.c-search {
+
+    @media (max-width: 767px) {
+        display: block !important;
+        width: 100%;
+
+        .c-search-form {
+            display: block !important;
+            width: calc(100% - 3rem);
+            right: auto;
+            left: 1.5rem;
+            top: 0;
+
+        }
+
+        .c-search-icon,
+        .c-search-close {
+            display: none !important;
+        }
+    }
+
+    @media (min-width: 768px) {
+        position: relative !important;
+    }
+    
+
+    .nav-previous { display: none; }
+
+    .c-search-form {
+        background-color: white;
+        
+
+        label {
+            display: none;
+        }
+
+        input#s {
+            height: var(--tap);
+            line-height: var(--tap);
+            padding: 0 0.5rem;
+            font-size: 16px;
+            font-family: var(--font);
+        }
+
+        #searchsubmit {
+            background-color: var(--color-lite);
+            background: var(--color-lite) url('../img/search.svg') no-repeat center;
+            background-size: 1.66rem;
+            width: var(--tap);
+            height: var(--tap);
+            border: 0;
+            border-radius: 50%;
+            font-size: 0;
+            padding: 0 !important;
+
+        }
+
+        form {
+            display: grid;
+            grid-template-columns: 1fr var(--tap);
+            gap: 0.5rem;
+        }
+
+    }
+
+
+    
+}
+
+.c-search-icon {
+    // margin: 0 -0.66rem 0 -0.25rem;
+    min-height: var(--tap);
+    line-height: var(--tap);
+    width: var(--tap);
+    display: block;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0;
+    cursor: pointer;
+
+    img {
+        width: 1.66rem;
+        height: 1.66rem;
+    }
+}
+
+
+
