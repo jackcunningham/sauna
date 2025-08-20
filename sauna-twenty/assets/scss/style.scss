@@ -1,42 +1,42 @@
 /* Site-wide styles */
-@import "variables";
-@import "global";
+@use "variables";
+@use "global";
 
 /* Components */
-@import "components/c-button";
-@import "components/c-cells";
-@import "components/c-consultants";
-@import "components/c-faqs";
-@import "components/c-feature";
-@import "components/c-footer";
-@import "components/c-form";
-@import "components/c-header";
-@import "components/c-inclusions";
-@import "components/c-hero";
-@import "components/c-highlights";
-@import "components/c-gallery";
-@import "components/c-minicart";
-@import "components/c-navigation";
-@import "components/c-radios";
-@import "components/c-ranges";
-@import "components/c-posts";
-@import "components/c-pills";
-@import "components/c-products";
-@import "components/c-row";
-@import "components/c-search";
-@import "components/c-select";
-@import "components/c-tabs";
-@import "components/c-tag";
-@import "components/c-tiles";
-@import "components/c-testimonials";
+@use "components/c-button";
+@use "components/c-cells";
+@use "components/c-consultants";
+@use "components/c-faqs";
+@use "components/c-feature";
+@use "components/c-footer";
+@use "components/c-form";
+@use "components/c-header";
+@use "components/c-inclusions";
+@use "components/c-hero";
+@use "components/c-highlights";
+@use "components/c-gallery";
+@use "components/c-minicart";
+@use "components/c-navigation";
+@use "components/c-radios";
+@use "components/c-ranges";
+@use "components/c-posts";
+@use "components/c-pills";
+@use "components/c-products";
+@use "components/c-row";
+@use "components/c-search";
+@use "components/c-select";
+@use "components/c-tabs";
+@use "components/c-tag";
+@use "components/c-tiles";
+@use "components/c-testimonials";
 
 /* Overrides */
-@import "overides/o-product";
-@import "overides/o-cart";
-@import "overides/o-checkout";
-@import "overides/swiper";
+@use "overides/o-product";
+@use "overides/o-cart";
+@use "overides/o-checkout";
+@use "overides/swiper";
 
 
 /* Utility overrides last */
-@import "utilities";
+@use "utilities";
 

@@ -202,12 +202,13 @@
         width: 12rem;
         background: var(--color-lite);
         border-radius: 32px;
-        overflow: hidden;
+        // overflow: hidden;
         z-index: 8;
         box-shadow: inset 0 0 0 1.5px var(--color-primary), 2px 2px 2px rgba(0,0,0,0.15), 5px 5px 12px rgba(0,0,0,0.25) ;
         @media (max-width: 767px) { display: none !important; }
 
         li {
+          position: relative;
           display: block;
           list-style: none;
           padding: 0;
@@ -222,14 +223,27 @@
             white-space: normal;
 
             &:hover {
-              background: rgba(0,0,0,0.06);
+              // background: rgba(0,0,0,0.06);
+              text-decoration: underline;
             }
           }
 
           &:first-child a { padding-top: 1.33rem; }
           &:last-child a { padding-bottom: 1.33rem; }
 
+          ul.sub-menu {
+            display: none;
+            transform: translateX(11.75rem);
+            top: 0;
 
+    
+          }
+
+          &:hover {
+            ul.sub-menu {
+              display: block;
+            }
+          }
         }
       }
 
@@ -244,18 +258,35 @@
 
     }
 
-    li:first-child ul.sub-menu li:last-child a {
-      background-color: var(--color-primary);
-      color: #fff;
-      margin: 0.33rem 1rem 1rem 1rem;
-      border-radius: 30px;
-      display: block;
-      padding: 1rem 2rem; 
-      text-align: center;
-    }
-
   }
 }
+
+.c-burger-menu > ul > li:first-child > ul.sub-menu > li:last-child > a {
+  background-color: var(--color-primary);
+  color: #fff;
+  margin: 0.33rem 1rem 1rem 1rem;
+  border-radius: 30px;
+  display: block;
+  padding: 1rem 2rem; 
+  text-align: center;
+}
+
+
+.c-navigation li li.menu-item-has-children > a {
+  display: block;
+  position: relative;
+  &::after {
+    content: '▼';
+    display: inline-block;
+    
+    line-height: 1rem;
+    margin: 0 0.5rem;
+    transform: rotate(-90deg);
+    transform-origin: center;
+    font-size: 7px;
+  }
+}
+
 
 
 
